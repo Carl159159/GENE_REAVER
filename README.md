@@ -1,10 +1,12 @@
+<p align="center">
+  <img src="docs/images/cover.jpg" alt="《适应者图鉴》封面" width="100%">
+</p>
+
 # 适应者图鉴 · Adaptation Atlas
 
 > 在核废土上，偷走别的物种的器官，拼一只属于自己的怪物，然后送它坐上食物链的顶端。
 
 **基于生物基因编辑和进化幻想的小游戏 · 目前处在原型阶段**
-
-![封面](docs/images/cover.jpg)
 
 **Godot 4.7** · 2D 手绘 · 回合制 · 桌面端 · GDScript
 
