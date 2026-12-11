@@ -446,8 +446,10 @@ func _finish_fit() -> void:
 
 func _show_specimen(show_specimen: bool) -> void:
 	rig.visible = show_specimen and torso == Adaptation.DOG
-	tiger.visible = show_specimen and torso == Adaptation.TIGER and (
-		not fitting or cycle.clock < MutationCycle.SEAL or cycle.clock >= MutationCycle.OPEN)
+	tiger.visible = show_specimen and torso == Adaptation.TIGER
+	# Bring the assembled tiger up behind the moving hood before the reveal cue.
+	tiger.modulate.a = smoothstep(MutationCycle.LIFT, MutationCycle.LIFT + 0.25, cycle.clock) if (
+		fitting and cycle.clock >= MutationCycle.LIFT) else 1.0
 
 func _sync_tiger() -> void:
 	if torso == Adaptation.TIGER and not _native_tiger_ready:

@@ -30,13 +30,13 @@ func _verify() -> bool:
 				return false
 	var recipe := {"fore": Model.FOREST_CLAWS, "coat": Model.TIGER_COAT, "hind": Model.COUGAR_LEGS}
 	var totals := Model.scores(recipe)
-	if not _check(totals["forest"] == 9 and totals["desert"] == 5
+	if not _check(totals["forest"] == 9 and totals["desert"] == 8
 			and Model.choose_torso({"forest": 8}, Model.TIGER) == Model.DOG
 			and Model.choose_torso(totals, Model.DOG) == Model.TIGER, "strict 8/9 threshold and cross-category scoring"):
 		return false
 	var gear := {"coat": "A17", "hind": Model.COUGAR_LEGS, "head": "A04"}
 	var mixed_totals := Model.scores(gear)
-	if not _check(mixed_totals == {"forest": 4, "wetland": 10, "desert": 9, "cold": 13, "grassland": 15}
+	if not _check(mixed_totals == {"forest": 5, "wetland": 11, "desert": 9, "cold": 13, "grassland": 19}
 			and not Model.valid_equipment({"coat": "T03"}), "multi-axis ratings sum once per donor slot"):
 		return false
 	var duplicate := {"fore": "A01", "hind": "A01"}

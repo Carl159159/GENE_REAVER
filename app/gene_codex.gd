@@ -243,7 +243,7 @@ func _build_skills() -> void:
 	skill_effect = _label(skills_view, "", Rect2(802, 341, 327, 75), 19, INK)
 	skill_effect.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 	skill_effect.add_theme_constant_override("line_spacing", 5)
-	forecast_plate = _panel_for(skills_view, Rect2(796, 415, 338, 42), Color("#173442"), Color("#4d7184"))
+	forecast_plate = _panel_for(skills_view, Rect2(796, 408, 338, 52), Color("#173442"), Color("#4d7184"))
 	var strip := StyleBoxFlat.new()
 	strip.bg_color = Color("#14303e")
 	strip.border_color = Color("#507f90")
@@ -252,7 +252,7 @@ func _build_skills() -> void:
 	strip.shadow_color = Color("#13243165")
 	strip.shadow_size = 2
 	forecast_plate.add_theme_stylebox_override("panel", strip)
-	skill_hint = _label(skills_view, "", Rect2(807, 419, 317, 34), 14, Hardware.LIGHT)
+	skill_hint = _label(skills_view, "", Rect2(807, 410, 317, 48), 13, Hardware.LIGHT)
 	skill_hint.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 	skill_hint.vertical_alignment = VERTICAL_ALIGNMENT_CENTER
 	forecast_state = _label(skills_view, "", Rect2(802, 470, 196, 30), 14, READOUT)

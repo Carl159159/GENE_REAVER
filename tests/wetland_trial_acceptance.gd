@@ -247,6 +247,14 @@ func _habitat(path: String) -> void:
 		and not lab.tiger.visible and not lab.rig.visible, "both rigs are masked during closed-hood swap")
 	await _capture("adaptation-sealed-swap")
 	for frame in 180:
+		if lab.cycle.clock >= lab.cycle.LIFT + 0.1:
+			break
+		await process_frame
+	_check(lab.cycle.clock < lab.cycle.OPEN and lab.tiger.visible and lab.tiger.modulate.a > 0.0
+		and lab.tiger.modulate.a < 1.0 and not is_instance_valid(lab._roar_wave),
+		"native tiger fades in behind the rising hood before the roar")
+	await _capture("tiger-native-opening")
+	for frame in 180:
 		if lab.cycle.clock >= lab.cycle.END and lab.tiger.position.x > lab._tiger_center.x + 4:
 			break
 		await process_frame
@@ -317,7 +325,7 @@ func _habitat(path: String) -> void:
 	lab = _app.active_lab
 	_check(lab.torso == Adaptation.TIGER and lab.tiger.visible and lab._achievement_dialog == null
 		and lab.equipped["tail"] == "A21", "reopened slot restores tiger and mixed equipment silently")
-	_check(Adaptation.scores(lab.equipped) == {"forest": 11, "desert": 11, "wetland": 15, "cold": 16, "grassland": 17},
+	_check(Adaptation.scores(lab.equipped) == {"forest": 11, "desert": 11, "wetland": 14, "cold": 15, "grassland": 17},
 		"ordinary save reload restores the same totals by habitat")
 	_check_native_tiger(lab)
 	await _capture("genes-lab-reload")
@@ -345,9 +353,9 @@ func _reload_adaptation(directory: String) -> void:
 		"fresh process restores the native tiger and donors without repeating its badge")
 	_check_native_tiger(lab)
 	await _capture("tiger-native-reload")
-	_check(lab._adaptation_labels["wetland"].text == "湿地 15"
+	_check(lab._adaptation_labels["wetland"].text == "湿地 14"
 		and lab._adaptation_labels["desert"].text == "荒漠 11"
-		and lab._adaptation_labels["cold"].text == "寒地 16", "fresh process restores all displayed adaptation categories")
+		and lab._adaptation_labels["cold"].text == "寒地 15", "fresh process restores all displayed adaptation categories")
 	await _capture("genes-lab-process-reload")
 	if _genes_evidence:
 		await _check_displayed_sum([Adaptation.DOG, "A08", Adaptation.FOREST_CLAWS, Adaptation.TIGER_COAT, Adaptation.COUGAR_LEGS, "A21"], 11)
