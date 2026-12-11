@@ -300,8 +300,6 @@ adaptation-atlas-godot/
 
 制作方法全部写进 [宣传片方案](docs/宣传片方案.md)：世界观、折页分镜（一张长图分三折依次展开）、大字排版规格、实机录制管线（Godot Movie Maker + 驱动脚本）、音频时间轴与输出参数。
 
-![宣传片封面](docs/images/cover.jpg)
-
 ---
 
 ## 十五、素材与许可
