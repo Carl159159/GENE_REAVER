@@ -1,0 +1,8 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="PackedScene" path="res://assets/creatures/dog/base/frame_0/rigged_canine.tscn" id="1_rig"]
+
+[node name="GrayWolf" instance=ExtResource("1_rig")]
+body_art = 2
+head_frame = 5
+hind_leg_frame = 3

@@ -1,0 +1,150 @@
+[gd_scene load_steps=17 format=3]
+
+[ext_resource type="Script" path="res://app/gene_codex.gd" id="1"]
+[ext_resource type="Texture2D" path="res://assets/environments/lab/isolation_well/background_cel.png" id="2"]
+[ext_resource type="Texture2D" path="res://assets/environments/lab/isolation_well/coolant_hose.png" id="3"]
+[ext_resource type="Texture2D" path="res://assets/environments/lab/isolation_well/signal_hose.png" id="4"]
+[ext_resource type="Texture2D" path="res://assets/environments/lab/isolation_well/coolant_hose.png" id="5"]
+[ext_resource type="Texture2D" path="res://assets/environments/lab/isolation_well/top_frame_cel.tres" id="6"]
+[ext_resource type="Texture2D" path="res://assets/environments/lab/isolation_well/floor_frame_cel.tres" id="7"]
+[ext_resource type="Texture2D" path="res://assets/environments/lab/isolation_well/gene_codex/archive_rack.png" id="8"]
+[ext_resource type="Texture2D" path="res://assets/environments/lab/isolation_well/gene_codex/reader.png" id="9"]
+[ext_resource type="Script" path="res://app/lab_service_mount.gd" id="mount"]
+[ext_resource type="Texture2D" path="res://assets/environments/lab/isolation_well/key_teal.png" id="11"]
+[ext_resource type="Texture2D" path="res://assets/environments/lab/isolation_well/key_teal.png" id="12"]
+[ext_resource type="Material" path="res://assets/environments/lab/isolation_well/cel_frame.tres" id="frame"]
+[ext_resource type="Material" path="res://assets/environments/lab/isolation_well/cel_control.tres" id="control"]
+[ext_resource type="Material" path="res://assets/environments/lab/isolation_well/wetland_color.tres" id="wetland_color"]
+[ext_resource type="Material" path="res://assets/environments/lab/isolation_well/backdrop_color.tres" id="backdrop"]
+
+[node name="GeneCodex" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1")
+
+[node name="Background" type="TextureRect" parent="."]
+material = ExtResource("backdrop")
+layout_mode = 0
+offset_left = 0.0
+offset_top = 0.0
+offset_right = 1280.0
+offset_bottom = 720.0
+mouse_filter = 2
+texture = ExtResource("2")
+expand_mode = 1
+
+[node name="RackFeed" type="TextureRect" parent="."]
+material = ExtResource("frame")
+layout_mode = 0
+offset_left = 3.0
+offset_top = 92.0
+offset_right = 95.0
+offset_bottom = 596.0
+mouse_filter = 2
+texture = ExtResource("3")
+expand_mode = 1
+flip_h = true
+
+[node name="ReaderFeed" type="TextureRect" parent="."]
+material = ExtResource("frame")
+layout_mode = 0
+offset_left = 1167.0
+offset_top = 87.0
+offset_right = 1279.0
+offset_bottom = 624.0
+mouse_filter = 2
+texture = ExtResource("4")
+expand_mode = 1
+flip_h = true
+
+[node name="ReaderReturn" type="TextureRect" parent="."]
+material = ExtResource("frame")
+layout_mode = 0
+offset_left = 1038.0
+offset_top = 465.0
+offset_right = 1146.0
+offset_bottom = 673.0
+mouse_filter = 2
+texture = ExtResource("5")
+expand_mode = 1
+rotation = 0.35
+
+[node name="TopBeam" type="TextureRect" parent="."]
+material = ExtResource("wetland_color")
+layout_mode = 0
+offset_left = 0.0
+offset_top = 0.0
+offset_right = 1280.0
+offset_bottom = 112.0
+mouse_filter = 2
+texture = ExtResource("6")
+expand_mode = 1
+
+[node name="FloorBeam" type="TextureRect" parent="."]
+material = ExtResource("wetland_color")
+layout_mode = 0
+offset_left = 0.0
+offset_top = 644.0
+offset_right = 1280.0
+offset_bottom = 720.0
+mouse_filter = 2
+texture = ExtResource("7")
+expand_mode = 1
+
+[node name="ArchiveRack" type="TextureRect" parent="."]
+material = ExtResource("frame")
+layout_mode = 0
+offset_left = 0.0
+offset_top = 103.0
+offset_right = 435.0
+offset_bottom = 633.0
+mouse_filter = 2
+texture = ExtResource("8")
+expand_mode = 1
+
+[node name="Reader" type="TextureRect" parent="."]
+material = ExtResource("frame")
+layout_mode = 0
+offset_left = 426.0
+offset_top = 97.0
+offset_right = 1262.0
+offset_bottom = 643.0
+mouse_filter = 2
+texture = ExtResource("9")
+expand_mode = 1
+
+[node name="BackConsole" type="Node2D" parent="."]
+position = Vector2(32, 586)
+scale = Vector2(0.72, 0.72)
+script = ExtResource("mount")
+
+[node name="PreviousKey" type="TextureRect" parent="."]
+material = ExtResource("control")
+layout_mode = 0
+offset_left = 557.0
+offset_top = 552.0
+offset_right = 677.0
+offset_bottom = 616.0
+mouse_filter = 2
+texture = ExtResource("11")
+expand_mode = 1
+
+[node name="NextKey" type="TextureRect" parent="."]
+material = ExtResource("control")
+layout_mode = 0
+offset_left = 1058.0
+offset_top = 552.0
+offset_right = 1178.0
+offset_bottom = 616.0
+mouse_filter = 2
+texture = ExtResource("12")
+expand_mode = 1
+
+[node name="Interface" type="Control" parent="."]
+layout_mode = 0
+mouse_filter = 2
+

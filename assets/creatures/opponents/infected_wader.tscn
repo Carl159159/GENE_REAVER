@@ -1,0 +1,105 @@
+[gd_scene load_steps=9 format=3]
+
+[ext_resource type="Script" path="res://assets/creatures/opponents/infected_wader_pose.gd" id="1_pose"]
+[ext_resource type="Texture2D" path="res://assets/creatures/opponents/infected_wader_parts.png" id="2_parts"]
+
+[sub_resource type="AtlasTexture" id="Atlas_Head"]
+atlas = ExtResource("2_parts")
+region = Rect2(22, 43, 458, 442)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="Atlas_Torso"]
+atlas = ExtResource("2_parts")
+region = Rect2(524, 146, 474, 271)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="Atlas_Wing"]
+atlas = ExtResource("2_parts")
+region = Rect2(1024, 116, 499, 323)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="Atlas_Leg"]
+atlas = ExtResource("2_parts")
+region = Rect2(87, 531, 367, 468)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="Atlas_Tail"]
+atlas = ExtResource("2_parts")
+region = Rect2(527, 584, 470, 376)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="Atlas_Bloom"]
+atlas = ExtResource("2_parts")
+region = Rect2(1086, 591, 404, 344)
+filter_clip = true
+
+[node name="InfectedWaderRig" type="Node2D"]
+script = ExtResource("1_pose")
+
+[node name="LegFar" type="Node2D" parent="."]
+position = Vector2(90, -126)
+
+[node name="Sprite" type="Sprite2D" parent="LegFar"]
+modulate = Color(0.65, 0.69, 0.71, 1)
+position = Vector2(-76, -20)
+scale = Vector2(0.31, 0.31)
+texture = SubResource("Atlas_Leg")
+centered = false
+
+[node name="Tail" type="Node2D" parent="."]
+position = Vector2(76, -122)
+
+[node name="Sprite" type="Sprite2D" parent="Tail"]
+position = Vector2(-8, -77)
+scale = Vector2(0.3, 0.3)
+texture = SubResource("Atlas_Tail")
+centered = false
+
+[node name="Torso" type="Node2D" parent="."]
+position = Vector2(0, -127)
+
+[node name="Sprite" type="Sprite2D" parent="Torso"]
+position = Vector2(-103, -68)
+scale = Vector2(0.47, 0.47)
+texture = SubResource("Atlas_Torso")
+centered = false
+
+[node name="LegNear" type="Node2D" parent="."]
+position = Vector2(-40, -128)
+
+[node name="Sprite" type="Sprite2D" parent="LegNear"]
+position = Vector2(-77, -20)
+scale = Vector2(0.32, 0.32)
+texture = SubResource("Atlas_Leg")
+centered = false
+
+[node name="Head" type="Node2D" parent="."]
+position = Vector2(-74, -120)
+
+[node name="Sprite" type="Sprite2D" parent="Head"]
+position = Vector2(-176, -175)
+scale = Vector2(0.51, 0.51)
+texture = SubResource("Atlas_Head")
+centered = false
+
+[node name="BeakContact" type="Marker2D" parent="Head/Sprite"]
+position = Vector2(5, 175)
+
+[node name="Wing" type="Node2D" parent="."]
+position = Vector2(1, -157)
+
+[node name="Sprite" type="Sprite2D" parent="Wing"]
+position = Vector2(-78, -78)
+scale = Vector2(0.47, 0.47)
+texture = SubResource("Atlas_Wing")
+centered = false
+
+[node name="Bloom" type="Node2D" parent="."]
+position = Vector2(48, -188)
+
+[node name="Sprite" type="Sprite2D" parent="Bloom"]
+position = Vector2(-20, -64)
+scale = Vector2(0.27, 0.27)
+texture = SubResource("Atlas_Bloom")
+centered = false
+

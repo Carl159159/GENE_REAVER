@@ -1,0 +1,17 @@
+[remap]
+
+importer="font_data_bmfont"
+type="FontFile"
+uid="uid://tdpqk45y7y82"
+path="res://.godot/imported/reed_damage_digits.fnt-1d1144dd8e8689ca2347bafad7207047.fontdata"
+
+[deps]
+
+source_file="res://assets/ui/battle/reed_damage_digits.fnt"
+dest_files=["res://.godot/imported/reed_damage_digits.fnt-1d1144dd8e8689ca2347bafad7207047.fontdata"]
+
+[params]
+
+fallbacks=[]
+compress=true
+scaling_mode=2

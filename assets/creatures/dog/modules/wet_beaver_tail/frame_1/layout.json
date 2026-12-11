@@ -1,0 +1,23 @@
+{
+  "id": "A05",
+  "title": "BEAVER RUDDER TAIL",
+  "module_id": "wet_beaver_tail",
+  "slot": "tail",
+  "replacements": {
+    "tail": {
+      "part": "wet_beaver_tail",
+      "x": 30,
+      "y": 328,
+      "width": 278,
+      "height": 210
+    }
+  },
+  "approved": true,
+  "appearance_frame": 1,
+  "base_appearance_frame": 0,
+  "baseline_y": 651,
+  "stage_size": [
+    1400,
+    770
+  ]
+}

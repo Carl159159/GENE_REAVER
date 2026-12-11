@@ -1,0 +1,16 @@
+# Godot
+.godot/
+export.cfg
+*.translation
+
+# 构建与录制产物（exe / 录屏 / 宣传片成片，体积过大）
+build/
+*.exe
+*.pck
+*.avi
+
+# 系统与编辑器
+Thumbs.db
+.DS_Store
+.idea/
+.vscode/

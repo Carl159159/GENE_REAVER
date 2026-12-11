@@ -1,0 +1,172 @@
+[gd_scene load_steps=20 format=3]
+
+[ext_resource type="Texture2D" path="res://assets/creatures/dog/base/frame_0/parts/body.png" id="1_body"]
+[ext_resource type="Texture2D" path="res://assets/creatures/dog/base/frame_0/parts/eye.png" id="2_eye"]
+[ext_resource type="Texture2D" path="res://assets/creatures/dog/base/frame_0/parts/far_ear.png" id="3_far_ear"]
+[ext_resource type="Texture2D" path="res://assets/creatures/dog/base/frame_0/parts/fore_leg.png" id="4_fore_leg"]
+[ext_resource type="Texture2D" path="res://assets/creatures/dog/base/frame_0/parts/hind_leg.png" id="5_hind_leg"]
+[ext_resource type="Texture2D" path="res://assets/creatures/dog/base/frame_0/parts/lower_jaw.png" id="6_lower_jaw"]
+[ext_resource type="Texture2D" path="res://assets/creatures/dog/base/frame_0/parts/near_ear.png" id="7_near_ear"]
+[ext_resource type="Texture2D" path="res://assets/creatures/dog/base/frame_0/parts/tail.png" id="8_tail"]
+[ext_resource type="Texture2D" path="res://assets/creatures/dog/base/frame_0/parts/upper_jaw.png" id="9_upper_jaw"]
+[ext_resource type="Script" path="res://assets/creatures/dog/base/frame_0/frame_0.gd" id="10_foreleg_frames"]
+[ext_resource type="Texture2D" path="res://assets/creatures/dog/modules/wet_mussel_guard/frame_1/wet_mussel_guard_far.png" id="11_shell_far"]
+[ext_resource type="Texture2D" path="res://assets/creatures/dog/modules/wet_mussel_guard/frame_1/wet_mussel_guard_near.png" id="12_shell_near"]
+[ext_resource type="Texture2D" path="res://assets/creatures/dog/modules/wet_otter_whisker/frame_1/wet_otter_whisker_pad.png" id="13_cheek_pad"]
+[ext_resource type="Texture2D" path="res://assets/creatures/dog/modules/wet_otter_whisker/frame_1/wet_otter_whisker_bundle.png" id="14_whiskers"]
+[ext_resource type="AnimationLibrary" path="res://assets/creatures/dog/base/frame_0/idle_gestures.tres" id="15_idle"]
+[ext_resource type="Texture2D" path="res://assets/creatures/dog/modules/wetland_expansion/cuttlefish/whole.tres" id="16_mantle"]
+[ext_resource type="AnimationLibrary" path="res://assets/creatures/dog/base/frame_0/fit_reactions.tres" id="17_fit"]
+[ext_resource type="Script" path="res://assets/creatures/dog/base/frame_0/heron_neck.gd" id="18_neck"]
+[ext_resource type="AnimationLibrary" path="res://assets/creatures/dog/base/frame_0/module_idle.tres" id="19_module_idle"]
+
+[node name="WetlandCanineFrame0" type="Node2D"]
+script = ExtResource("10_foreleg_frames")
+metadata/appearance_frame = 0
+
+[node name="tail" type="Sprite2D" parent="."]
+position = Vector2(-425.3, -299.76)
+scale = Vector2(0.68345324, 0.67134831)
+texture = ExtResource("8_tail")
+centered = false
+offset = Vector2(-230.74, -56.96)
+
+[node name="leg2" type="Sprite2D" parent="."]
+position = Vector2(-210.51, -254.87)
+scale = Vector2(0.59466667, 0.6502947)
+texture = ExtResource("5_hind_leg")
+centered = false
+offset = Vector2(-236.25, -117.07)
+modulate = Color(0.77, 0.77, 0.77, 1)
+
+[node name="arm2" type="Sprite2D" parent="."]
+position = Vector2(269.61, -256)
+scale = Vector2(0.65625, 0.61776062)
+texture = ExtResource("4_fore_leg")
+centered = false
+offset = Vector2(-141.12, -103.6)
+modulate = Color(0.78, 0.78, 0.78, 1)
+
+[node name="body" type="Sprite2D" parent="."]
+position = Vector2(-36.64, -263.63)
+scale = Vector2(1.2821369, 1.1567398)
+texture = ExtResource("1_body")
+centered = false
+offset = Vector2(-311.48, -232.87)
+
+[node name="coat" type="Node2D" parent="body"]
+visible = false
+
+[node name="shell_far" type="Sprite2D" parent="body/coat"]
+position = Vector2(-170.309426, -252.753471)
+scale = Vector2(0.482991261, 0.514899198)
+texture = ExtResource("11_shell_far")
+centered = false
+modulate = Color(0.84, 0.84, 0.84, 1)
+
+[node name="shell_near" type="Sprite2D" parent="body/coat"]
+position = Vector2(-184.348489, -206.070544)
+scale = Vector2(0.426497197, 0.442828856)
+texture = ExtResource("12_shell_near")
+centered = false
+
+[node name="mantle" type="Sprite2D" parent="body"]
+visible = false
+position = Vector2(-295, -225)
+scale = Vector2(0.267, 0.284)
+texture = ExtResource("16_mantle")
+centered = false
+
+[node name="HeronNeck" type="Node2D" parent="."]
+visible = false
+script = ExtResource("18_neck")
+
+[node name="leg1" type="Sprite2D" parent="."]
+position = Vector2(-313.57, -276.4)
+scale = Vector2(0.696, 0.71709234)
+texture = ExtResource("5_hind_leg")
+centered = false
+offset = Vector2(-236.25, -122.16)
+
+[node name="arm1" type="Sprite2D" parent="."]
+position = Vector2(148.51, -286.2)
+scale = Vector2(0.79017857, 0.69305019)
+texture = ExtResource("4_fore_leg")
+centered = false
+offset = Vector2(-141.12, -103.6)
+
+[node name="head" type="Node2D" parent="."]
+position = Vector2(299, -244)
+
+[node name="far_ear" type="Sprite2D" parent="head"]
+position = Vector2(74.4, -77.4)
+scale = Vector2(0.60846561, 0.6039604)
+texture = ExtResource("3_far_ear")
+centered = false
+offset = Vector2(-143.64, -161.6)
+modulate = Color(0.83, 0.83, 0.83, 1)
+
+[node name="lower_jaw" type="Sprite2D" parent="head"]
+position = Vector2(52.4, 58.8)
+scale = Vector2(0.76023392, 0.78832117)
+texture = ExtResource("6_lower_jaw")
+centered = false
+offset = Vector2(-64.98, -47.95)
+
+[node name="upper_jaw" type="Sprite2D" parent="head"]
+position = Vector2(1.9, 15.48)
+scale = Vector2(0.76017131, 0.75649351)
+texture = ExtResource("9_upper_jaw")
+centered = false
+offset = Vector2(-84.06, -172.48)
+
+[node name="near_ear" type="Sprite2D" parent="head"]
+position = Vector2(66.8, -64.35)
+scale = Vector2(0.44411765, 0.49132948)
+texture = ExtResource("7_near_ear")
+centered = false
+offset = Vector2(-272, -119.37)
+
+[node name="eye" type="Sprite2D" parent="head"]
+position = Vector2(134.5, -21.5)
+scale = Vector2(0.36774194, 0.37634409)
+texture = ExtResource("2_eye")
+centered = false
+offset = Vector2(-77.5, -46.5)
+
+[node name="whisker_addon" type="Node2D" parent="head"]
+visible = false
+
+[node name="cheek_pad" type="Sprite2D" parent="head/whisker_addon"]
+position = Vector2(93, -2)
+scale = Vector2(0.175342466, 0.161925602)
+texture = ExtResource("13_cheek_pad")
+centered = false
+
+[node name="whiskers" type="Sprite2D" parent="head/whisker_addon"]
+position = Vector2(176, 2)
+scale = Vector2(0.232931727, 0.210242588)
+texture = ExtResource("14_whiskers")
+centered = false
+
+[node name="on_head" type="Node2D" parent="."]
+position = Vector2(360, -345)
+
+[node name="in_front_of_all" type="Node2D" parent="."]
+
+[node name="above_of_all" type="Node2D" parent="."]
+
+[node name="IdlePose" type="AnimationPlayer" parent="."]
+libraries = {
+&"": ExtResource("15_idle"),
+&"fit": ExtResource("17_fit"),
+&"module_idle": ExtResource("19_module_idle")
+}
+
+[node name="FitVoice" type="AudioStreamPlayer" parent="."]
+volume_db = -9.0
+bus = &"Effects"
+
+[node name="IdleSound" type="AudioStreamPlayer" parent="."]
+volume_db = -5.5
+bus = &"Effects"

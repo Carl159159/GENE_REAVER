@@ -1,0 +1,30 @@
+{
+  "id": "A03",
+  "title": "HERON STRIDE",
+  "module_id": "wet_heron_stride",
+  "slot": "hind",
+  "replacements": {
+    "leg1": {
+      "part": "wet_heron_stride",
+      "x": 201,
+      "y": 287,
+      "width": 248,
+      "height": 365
+    },
+    "leg2": {
+      "part": "wet_heron_stride",
+      "x": 328,
+      "y": 320,
+      "width": 215,
+      "height": 331
+    }
+  },
+  "approved": true,
+  "appearance_frame": 1,
+  "base_appearance_frame": 0,
+  "baseline_y": 651,
+  "stage_size": [
+    1400,
+    770
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "A06",
+  "title": "BULLFROG LEAP",
+  "module_id": "wet_frog_leap",
+  "slot": "hind",
+  "replacements": {
+    "leg1": {
+      "part": "wet_frog_leap",
+      "x": 172,
+      "y": 287,
+      "width": 288,
+      "height": 365
+    },
+    "leg2": {
+      "part": "wet_frog_leap",
+      "x": 309,
+      "y": 320,
+      "width": 242,
+      "height": 331
+    }
+  },
+  "approved": true,
+  "appearance_frame": 2,
+  "base_appearance_frame": 0,
+  "baseline_y": 651,
+  "stage_size": [
+    1400,
+    770
+  ]
+}

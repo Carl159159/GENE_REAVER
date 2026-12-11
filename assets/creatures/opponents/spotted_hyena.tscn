@@ -1,0 +1,9 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="PackedScene" path="res://assets/creatures/dog/base/frame_0/rigged_canine.tscn" id="1_rig"]
+
+[node name="SpottedHyena" instance=ExtResource("1_rig")]
+body_art = 1
+head_frame = 4
+coat_frame = 1
+hind_leg_frame = 4

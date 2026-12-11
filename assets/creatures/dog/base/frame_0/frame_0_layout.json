@@ -1,0 +1,171 @@
+{
+  "width": 1400,
+  "height": 770,
+  "view": "right",
+  "appearance_frame": 0,
+  "baseline_y": 651,
+  "layers": [
+    {
+      "slot": "tail",
+      "part": "tail",
+      "x": 117,
+      "y": 313,
+      "width": 190,
+      "height": 239,
+      "pivot_normalized": [
+        0.83,
+        0.16
+      ]
+    },
+    {
+      "slot": "leg2",
+      "part": "hind_leg",
+      "x": 349,
+      "y": 320,
+      "width": 223,
+      "height": 331,
+      "shade": 0.77,
+      "pivot_normalized": [
+        0.63,
+        0.23
+      ]
+    },
+    {
+      "slot": "arm2",
+      "part": "fore_leg",
+      "x": 877,
+      "y": 331,
+      "width": 147,
+      "height": 320,
+      "shade": 0.78,
+      "pivot_normalized": [
+        0.63,
+        0.2
+      ]
+    },
+    {
+      "slot": "body",
+      "part": "body",
+      "x": 264,
+      "y": 118,
+      "width": 768,
+      "height": 369,
+      "pivot_normalized": [
+        0.52,
+        0.73
+      ]
+    },
+    {
+      "slot": "leg1",
+      "part": "hind_leg",
+      "x": 222,
+      "y": 287,
+      "width": 261,
+      "height": 365,
+      "pivot_normalized": [
+        0.63,
+        0.24
+      ]
+    },
+    {
+      "slot": "arm1",
+      "part": "fore_leg",
+      "x": 737,
+      "y": 293,
+      "width": 177,
+      "height": 359,
+      "pivot_normalized": [
+        0.63,
+        0.2
+      ]
+    },
+    {
+      "slot": "head/far_ear",
+      "part": "far_ear",
+      "x": 986,
+      "y": 232,
+      "width": 115,
+      "height": 122,
+      "shade": 0.83,
+      "pivot_normalized": [
+        0.76,
+        0.8
+      ]
+    },
+    {
+      "slot": "head/lower_jaw",
+      "part": "lower_jaw",
+      "x": 1002,
+      "y": 428,
+      "width": 260,
+      "height": 108,
+      "pivot_normalized": [
+        0.19,
+        0.35
+      ]
+    },
+    {
+      "slot": "head/upper_jaw",
+      "part": "upper_jaw",
+      "x": 937,
+      "y": 292,
+      "width": 355,
+      "height": 233,
+      "pivot_normalized": [
+        0.18,
+        0.56
+      ]
+    },
+    {
+      "slot": "head/near_ear",
+      "part": "near_ear",
+      "x": 945,
+      "y": 284,
+      "width": 151,
+      "height": 85,
+      "pivot_normalized": [
+        0.8,
+        0.69
+      ]
+    },
+    {
+      "slot": "head/eye",
+      "part": "eye",
+      "x": 1105,
+      "y": 368,
+      "width": 57,
+      "height": 35,
+      "pivot_normalized": [
+        0.5,
+        0.5
+      ]
+    }
+  ],
+  "placeholder_slots": [
+    "on_head",
+    "in_front_of_all",
+    "above_of_all"
+  ],
+  "scene_origin": [
+    700,
+    651
+  ],
+  "head_group_anchor": [
+    999,
+    407
+  ],
+  "placeholder_positions": {
+    "on_head": [
+      1060,
+      306
+    ],
+    "in_front_of_all": [
+      700,
+      651
+    ],
+    "above_of_all": [
+      700,
+      651
+    ]
+  }
+}

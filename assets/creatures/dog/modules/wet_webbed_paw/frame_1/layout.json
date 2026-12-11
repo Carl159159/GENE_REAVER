@@ -1,0 +1,32 @@
+{
+  "rule_id": "A01",
+  "module_id": "wet_webbed_paw",
+  "base_appearance_frame": 0,
+  "approved": true,
+  "stage_size": [
+    1400,
+    770
+  ],
+  "baseline_y": 651,
+  "sprite_size": [
+    773,
+    1811
+  ],
+  "slots": {
+    "arm1": {
+      "x": 736,
+      "y": 293,
+      "width": 209,
+      "height": 359,
+      "shade": 1
+    },
+    "arm2": {
+      "x": 876,
+      "y": 331,
+      "width": 173,
+      "height": 320,
+      "shade": 0.78
+    }
+  },
+  "foreleg_variant_frame": 1
+}

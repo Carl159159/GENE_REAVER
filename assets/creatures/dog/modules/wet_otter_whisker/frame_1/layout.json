@@ -1,0 +1,32 @@
+{
+  "id": "A04",
+  "title": "OTTER WHISKERS",
+  "module_id": "wet_otter_whisker",
+  "slot": "head",
+  "additions": [
+    {
+      "name": "cheek_pad",
+      "part": "wet_otter_whisker_pad",
+      "x": 1092,
+      "y": 405,
+      "width": 128,
+      "height": 74
+    },
+    {
+      "name": "whiskers",
+      "part": "wet_otter_whisker_bundle",
+      "x": 1175,
+      "y": 409,
+      "width": 174,
+      "height": 78
+    }
+  ],
+  "approved": true,
+  "appearance_frame": 1,
+  "base_appearance_frame": 0,
+  "baseline_y": 651,
+  "stage_size": [
+    1400,
+    770
+  ]
+}

@@ -1,0 +1,230 @@
+[gd_scene load_steps=22 format=3]
+
+[ext_resource type="Script" path="res://app/wetland_lab.gd" id="1"]
+[ext_resource type="PackedScene" path="res://assets/creatures/dog/base/frame_0/rigged_canine.tscn" id="2"]
+[ext_resource type="Texture2D" path="res://assets/environments/lab/isolation_well/background_cel.png" id="3"]
+[ext_resource type="Texture2D" path="res://assets/environments/lab/isolation_well/coolant_hose.png" id="4"]
+[ext_resource type="Texture2D" path="res://assets/environments/lab/isolation_well/signal_hose.png" id="5"]
+[ext_resource type="Texture2D" path="res://assets/environments/lab/isolation_well/top_frame_cel.tres" id="9"]
+[ext_resource type="Texture2D" path="res://assets/environments/lab/isolation_well/rack_cel.png" id="10"]
+[ext_resource type="Texture2D" path="res://assets/environments/lab/isolation_well/terminal_cel.png" id="11"]
+[ext_resource type="Texture2D" path="res://assets/environments/lab/isolation_well/inspection_deck_cel.tres" id="12"]
+[ext_resource type="Texture2D" path="res://assets/environments/lab/isolation_well/inspection_front_cel.tres" id="13"]
+[ext_resource type="Texture2D" path="res://assets/environments/lab/isolation_well/floor_frame_cel.tres" id="14"]
+[ext_resource type="Script" path="res://app/lab_service_mount.gd" id="mount"]
+[ext_resource type="Texture2D" path="res://assets/environments/lab/isolation_well/key_violet.png" id="19"]
+[ext_resource type="Material" path="res://assets/environments/lab/isolation_well/cel_frame.tres" id="frame"]
+[ext_resource type="Material" path="res://assets/environments/lab/isolation_well/cel_control.tres" id="control"]
+[ext_resource type="Material" path="res://assets/environments/lab/isolation_well/wetland_color.tres" id="wetland_color"]
+[ext_resource type="Material" path="res://assets/environments/lab/isolation_well/backdrop_color.tres" id="backdrop"]
+[ext_resource type="Script" path="res://app/wetland_lab_depth.gd" id="depth"]
+[ext_resource type="Script" path="res://app/pipe_vents.gd" id="vents"]
+[ext_resource type="Script" path="res://app/lab_instruments.gd" id="instruments"]
+
+[sub_resource type="StyleBoxFlat" id="terminal_glass"]
+bg_color = Color(0.66, 0.82, 0.77, 1)
+corner_radius_top_left = 34
+corner_radius_top_right = 34
+corner_radius_bottom_left = 34
+corner_radius_bottom_right = 34
+
+[node name="WetlandLab" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1")
+
+[node name="Background" type="TextureRect" parent="."]
+material = ExtResource("backdrop")
+layout_mode = 0
+offset_left = 0.0
+offset_top = 0.0
+offset_right = 1280.0
+offset_bottom = 720.0
+mouse_filter = 2
+texture = ExtResource("3")
+expand_mode = 1
+
+[node name="DistantLight" type="Node2D" parent="."]
+script = ExtResource("depth")
+
+[node name="LeftCoolant" type="TextureRect" parent="."]
+material = ExtResource("frame")
+layout_mode = 0
+offset_left = 10.0
+offset_top = 122.0
+offset_right = 126.0
+offset_bottom = 580.0
+mouse_filter = 2
+texture = ExtResource("4")
+expand_mode = 1
+
+[node name="LeftSignals" type="TextureRect" parent="."]
+material = ExtResource("frame")
+layout_mode = 0
+offset_left = 217.0
+offset_top = 167.0
+offset_right = 314.0
+offset_bottom = 503.0
+mouse_filter = 2
+texture = ExtResource("5")
+expand_mode = 1
+flip_h = true
+
+[node name="RightSignals" type="TextureRect" parent="."]
+material = ExtResource("frame")
+layout_mode = 0
+offset_left = 1149.0
+offset_top = 119.0
+offset_right = 1265.0
+offset_bottom = 513.0
+mouse_filter = 2
+texture = ExtResource("5")
+expand_mode = 1
+
+[node name="RightCoolant" type="TextureRect" parent="."]
+material = ExtResource("frame")
+layout_mode = 0
+offset_left = 882.0
+offset_top = 265.0
+offset_right = 1034.0
+offset_bottom = 598.0
+mouse_filter = 2
+texture = ExtResource("4")
+expand_mode = 1
+flip_h = true
+
+[node name="TerminalReturn" type="TextureRect" parent="."]
+material = ExtResource("frame")
+layout_mode = 0
+offset_left = 1237.0
+offset_top = 462.0
+offset_right = 1281.0
+offset_bottom = 660.0
+mouse_filter = 2
+texture = ExtResource("5")
+expand_mode = 1
+
+[node name="TopFrame" type="TextureRect" parent="."]
+z_index = 7
+material = ExtResource("wetland_color")
+layout_mode = 0
+offset_left = 0.0
+offset_top = 0.0
+offset_right = 1280.0
+offset_bottom = 114.0
+mouse_filter = 2
+texture = ExtResource("9")
+expand_mode = 1
+
+[node name="Rack" type="TextureRect" parent="."]
+material = ExtResource("wetland_color")
+layout_mode = 0
+offset_left = 12.0
+offset_top = 119.0
+offset_right = 298.0
+offset_bottom = 546.0
+mouse_filter = 2
+texture = ExtResource("10")
+expand_mode = 1
+
+[node name="Terminal" type="TextureRect" parent="."]
+material = ExtResource("wetland_color")
+layout_mode = 0
+offset_left = 932.0
+offset_top = 155.0
+offset_right = 1278.0
+offset_bottom = 511.0
+mouse_filter = 2
+texture = ExtResource("11")
+expand_mode = 1
+
+[node name="TerminalGlass" type="Panel" parent="Terminal"]
+layout_mode = 0
+offset_left = 54.0
+offset_top = 86.0
+offset_right = 270.0
+offset_bottom = 243.0
+mouse_filter = 2
+theme_override_styles/panel = SubResource("terminal_glass")
+
+[node name="SpecimenLight" type="Node2D" parent="."]
+position = Vector2(627, 487)
+
+[node name="Deck" type="TextureRect" parent="."]
+material = ExtResource("wetland_color")
+layout_mode = 0
+offset_left = 279.0
+offset_top = 480.0
+offset_right = 965.0
+offset_bottom = 527.0
+mouse_filter = 2
+texture = ExtResource("12")
+expand_mode = 1
+
+[node name="ContactShadow" type="Node2D" parent="."]
+script = ExtResource("depth")
+detail = 1
+
+[node name="Specimen" parent="." instance=ExtResource("2")]
+position = Vector2(614, 502)
+scale = Vector2(0.405, 0.405)
+
+[node name="Front" type="TextureRect" parent="."]
+material = ExtResource("wetland_color")
+layout_mode = 0
+offset_left = 279.0
+offset_top = 527.0
+offset_right = 965.0
+offset_bottom = 582.0
+mouse_filter = 2
+texture = ExtResource("13")
+expand_mode = 1
+
+[node name="FloorFrame" type="TextureRect" parent="."]
+material = ExtResource("wetland_color")
+layout_mode = 0
+offset_left = 0.0
+offset_top = 642.0
+offset_right = 1280.0
+offset_bottom = 720.0
+mouse_filter = 2
+texture = ExtResource("14")
+expand_mode = 1
+
+[node name="BackConsole" type="Node2D" parent="."]
+position = Vector2(52, 555)
+script = ExtResource("mount")
+show_deck_feed = true
+
+[node name="CodexKey" type="TextureRect" parent="."]
+material = ExtResource("control")
+layout_mode = 0
+offset_left = 956.0
+offset_top = 504.0
+offset_right = 1097.0
+offset_bottom = 580.0
+mouse_filter = 2
+texture = ExtResource("19")
+expand_mode = 1
+
+[node name="EquipmentWear" type="Node2D" parent="."]
+z_index = 5
+script = ExtResource("depth")
+detail = 2
+
+[node name="PipeVents" type="Node2D" parent="."]
+z_index = 5
+script = ExtResource("vents")
+
+[node name="LabInstruments" type="Node2D" parent="."]
+z_index = 7
+script = ExtResource("instruments")
+
+[node name="Interface" type="Control" parent="."]
+layout_mode = 0
+mouse_filter = 2
+

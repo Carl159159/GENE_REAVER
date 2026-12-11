@@ -1,0 +1,35 @@
+{
+  "id": "A02",
+  "title": "MUSSEL GUARD",
+  "module_id": "wet_mussel_guard",
+  "slot": "coat",
+  "additions": [
+    {
+      "name": "shell_far",
+      "part": "wet_mussel_guard_far",
+      "before": "leg1",
+      "x": 445,
+      "y": 95,
+      "width": 553,
+      "height": 271,
+      "shade": 0.84
+    },
+    {
+      "name": "shell_near",
+      "part": "wet_mussel_guard_near",
+      "before": "leg1",
+      "x": 427,
+      "y": 149,
+      "width": 543,
+      "height": 293
+    }
+  ],
+  "approved": true,
+  "appearance_frame": 1,
+  "base_appearance_frame": 0,
+  "baseline_y": 651,
+  "stage_size": [
+    1400,
+    770
+  ]
+}
