@@ -10,6 +10,21 @@
 
 ---
 
+## 🚀 直接玩 / 直接看
+
+不想装引擎？从 Release 下：
+
+| 下载 | 大小 | 说明 |
+| --- | --- | --- |
+| [**Windows x64 试玩版**](https://github.com/Carl159159/-/releases/download/v0.1.0/AdaptationAtlas-Windows-x64.exe) | 261 MB | 免安装，双击即玩（三关 + 图鉴 + 五槽装配 + 虎型变身） |
+| [**1080p 宣传片**](https://github.com/Carl159159/-/releases/download/v0.1.0/AdaptationAtlas-Trailer-1080p.mp4) | 115 MB | 动态漫画成片 |
+| [**宣传片制作包**](https://github.com/Carl159159/-/releases/download/v0.1.0/AdaptationAtlas-Trailer-Production.zip) | 144 MB | 分层绘画、剪辑工程、录制脚本、1440p 实机素材 |
+| [校验值](https://github.com/Carl159159/-/releases/download/v0.1.0/SHA256SUMS.txt) | 306 B | SHA256SUMS |
+
+看源码想自己跑，见[第十一节](#十一运行)。
+
+---
+
 ## 一、这是什么
 
 一款**模块化生物 × 回合制试炼**的单机游戏。
@@ -163,6 +178,10 @@ A13–A22 是十个**类犬型变体**：沿用已审核的犬型骨架，只替
 
 森林部件（F01–F03）通过三关首胜逐件解锁：枯河床 → 林地伏击宽爪，雪林兽径 → 虎纹短毛，芦苇浅滩 → 美洲狮强劲后腿。
 
+适应值达到森林阈值后，隔离舱会**当场换掉整具躯干**——从犬型切成原生虎，出舱、虎啸、待机动作全部独立。
+
+![原生虎出舱与林中霸主成就](docs/images/tiger.jpg)
+
 ---
 
 ## 八、图鉴：真实物种与许可
@@ -270,7 +289,20 @@ adaptation-atlas-godot/
 
 ---
 
-## 十四、素材与许可
+## 十四、宣传片
+
+成片在 [Release v0.1.0](https://github.com/Carl159159/-/releases/tag/v0.1.0) 里：
+
+- [**1080p 成片**](https://github.com/Carl159159/-/releases/download/v0.1.0/AdaptationAtlas-Trailer-1080p.mp4) — 动态漫画 + 实机剪辑
+- [**制作包**](https://github.com/Carl159159/-/releases/download/v0.1.0/AdaptationAtlas-Trailer-Production.zip) — 分层绘画、剪辑工程、录制脚本、1440p 实机素材
+
+制作方法全部写进 [宣传片方案](docs/宣传片方案.md)：世界观、折页分镜（一张长图分三折依次展开）、大字排版规格、实机录制管线（Godot Movie Maker + 驱动脚本）、音频时间轴与输出参数。
+
+![宣传片封面](docs/images/cover.jpg)
+
+---
+
+## 十五、素材与许可
 
 - **实拍照片**：24 张物种照片来自 iNaturalist / Wikimedia Commons / Flickr / USFWS / Pexels，许可证为 CC BY 2.0 / CC BY 4.0 / CC BY-SA 2.0 / 3.0 / 4.0 / CC0 / Pexels License，**逐张署名**记录在 `content/wetland_codex_catalog.gd`。使用时请保留署名与许可；CC BY-SA 素材须以相同方式共享。
 - **字体**：界面与战斗字库为 OFL 授权（见 `assets/ui/battle/reed_battle_lettering-OFL.txt`）。
@@ -279,7 +311,7 @@ adaptation-atlas-godot/
 
 ---
 
-## 十五、当前状态
+## 十六、当前状态
 
 - **已完成**：主页 / 三槽存档 / 图鉴（24 张实拍 + 22 件部件）/ 五槽装配 / 隔离舱装配动效 / 三关试炼 / 战斗动作与特效 / 音频系统 / 森林虎型基底
 - **进行中**：A04、A08、A11、A12 四件概念技能接入试炼规则；湿地 / 荒漠 / 寒地 / 荒原四个适应维度
@@ -287,7 +319,7 @@ adaptation-atlas-godot/
 
 ---
 
-## 十六、构建产物
+## 十七、构建产物
 
 `build/` 存放导出的可执行文件、审片录屏与宣传片成片，**未纳入版本库**（体积过大，且随时会被重新导出）。
 
